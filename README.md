@@ -48,11 +48,13 @@ open MyApp.xcodeproj
 YourProject/
 ├── XcodeTemplate/
 │   ├── App.swift              # App entry point
-│   ├── ContentView.swift      # Main view
 │   └── Supporting Files/
 │       ├── Assets.xcassets    # Asset catalog
 │       ├── Preview Content/   # Preview assets
 │       └── *.entitlements     # Entitlements
+├── Modules/                   # Swift Package modules
+│   └── App/                   # Main app module
+│       └── Sources/App/
 ├── XcodeTemplate.xcodeproj/
 ├── setup_template.sh          # Setup script
 └── README.md

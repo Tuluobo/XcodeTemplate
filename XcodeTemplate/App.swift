@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import App
 
 @main
 struct App: SwiftUI.App {

@@ -7,17 +7,17 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		D27DE8D62F0EB3410010B710 /* App in Frameworks */ = {isa = PBXBuildFile; productRef = D27DE8D52F0EB3410010B710 /* App */; };
 		D2800DB82F0E9844007F5EFD /* Preview Content in Resources */ = {isa = PBXBuildFile; fileRef = D2800DB72F0E9844007F5EFD /* Preview Content */; };
 		D2BACEC22F0E971A005891C0 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2BACEC12F0E971A005891C0 /* App.swift */; };
-		D2BACEC42F0E971A005891C0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2BACEC32F0E971A005891C0 /* ContentView.swift */; };
 		D2BACEC62F0E971B005891C0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D2BACEC52F0E971B005891C0 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		D27DE8D32F0EB2D10010B710 /* App */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = App; path = Modules/App; sourceTree = "<group>"; };
 		D2800DB72F0E9844007F5EFD /* Preview Content */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "Preview Content"; sourceTree = "<group>"; };
 		D2BACEBE2F0E971A005891C0 /* XcodeTemplate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = XcodeTemplate.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D2BACEC12F0E971A005891C0 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
-		D2BACEC32F0E971A005891C0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		D2BACEC52F0E971B005891C0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D2BACEC72F0E971B005891C0 /* XcodeTemplate.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = XcodeTemplate.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -27,16 +27,26 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D27DE8D62F0EB3410010B710 /* App in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		D27DE8D42F0EB3410010B710 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		D2BACEB52F0E971A005891C0 = {
 			isa = PBXGroup;
 			children = (
+				D27DE8D32F0EB2D10010B710 /* App */,
 				D2BACEC02F0E971A005891C0 /* XcodeTemplate */,
+				D27DE8D42F0EB3410010B710 /* Frameworks */,
 				D2BACEBF2F0E971A005891C0 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -53,7 +63,6 @@
 			isa = PBXGroup;
 			children = (
 				D2BACEC12F0E971A005891C0 /* App.swift */,
-				D2BACEC32F0E971A005891C0 /* ContentView.swift */,
 				D2BACED02F0E97A6005891C0 /* Supporting Files */,
 			);
 			path = XcodeTemplate;
@@ -139,7 +148,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D2BACEC42F0E971A005891C0 /* ContentView.swift in Sources */,
 				D2BACEC22F0E971A005891C0 /* App.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -350,6 +358,13 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D27DE8D52F0EB3410010B710 /* App */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = App;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = D2BACEB62F0E971A005891C0 /* Project object */;
 }

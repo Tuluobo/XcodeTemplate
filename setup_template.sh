@@ -212,6 +212,22 @@ replace_in_files() {
             print_success "Updated $(basename "$file")"
         fi
     done
+
+    # Replace in Modules Swift files (author and date in header comments)
+    if [[ -d "${SCRIPT_DIR}/Modules" ]]; then
+        local module_swift_files
+        module_swift_files=$(find "${SCRIPT_DIR}/Modules" -name "*.swift" 2>/dev/null || true)
+        
+        for file in $module_swift_files; do
+            if [[ -f "$file" ]]; then
+                # Replace <Author> placeholder
+                sed -i '' "s|<Author>|${AUTHOR}|g" "$file"
+                # Replace <Date> placeholder
+                sed -i '' "s|<Date>|${TODAY}|g" "$file"
+                print_success "Updated Modules/$(basename "$file")"
+            fi
+        done
+    fi
 }
 
 rename_files_and_dirs() {

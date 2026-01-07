@@ -6,13 +6,16 @@ This file provides guidance to AI Agents when working with code in this reposito
 
 ```
 YourProject/
-├── XcodeTemplate/              # Main source directory
+├── XcodeTemplate/              # Main app target source
 │   ├── App.swift               # App entry point (@main)
-│   ├── ContentView.swift       # Root view
 │   └── Supporting Files/
 │       ├── Assets.xcassets     # Asset catalog (icons, colors, images)
 │       ├── Preview Content/    # SwiftUI preview assets
 │       └── XcodeTemplate.entitlements  # App capabilities
+├── Modules/                    # Swift Package modules
+│   └── App/                    # Main app module (local Swift Package)
+│       ├── Package.swift
+│       └── Sources/App/
 ├── XcodeTemplate.xcodeproj/    # Xcode project configuration
 └── README.md
 ```
@@ -47,6 +50,7 @@ All Swift files should include a standard header:
 - **SwiftUI-based** - Uses `@main` app lifecycle
 - **Multi-platform** - Supports iOS 14.0+ and macOS 11.0+
 - **Single WindowGroup** - Standard window management
+- **Modular** - Uses local Swift Packages in `Modules/` directory
 
 ## Build Commands
 
@@ -62,7 +66,10 @@ xcodebuild -project XcodeTemplate.xcodeproj -scheme XcodeTemplate -destination '
 
 | Directory | Purpose |
 |-----------|---------|
-| `XcodeTemplate/` | All Swift source code |
+| `XcodeTemplate/` | Main app target source code |
+| `Modules/` | Local Swift Package modules |
+| `Modules/App/` | Main app module (views, logic) |
 | `Supporting Files/` | Non-code resources (assets, entitlements) |
 | `Assets.xcassets/` | App icons, accent colors, image assets |
 | `Preview Content/` | Assets only used in SwiftUI previews |
+
